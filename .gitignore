@@ -1,0 +1,17 @@
+*.o
+*.out
+*.log
+*.bak
+wukong_v3
+dna_sim
+energy_flux
+extreme_test
+flying_predict
+lifetime
+mature_counter
+next
+state
+stock_predict
+stock_predict_v2
+
+private_hold/
